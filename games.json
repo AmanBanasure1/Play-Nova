@@ -1,0 +1,121 @@
+{
+  "siteUrl": "https://amanbanasure1.github.io/Play-Nova",
+  "games": [
+    {
+      "id": "turbo-neon-drift",
+      "title": "Turbo Neon Drift",
+      "category": "Racing",
+      "artTheme": "racing",
+      "builtIn": true,
+      "summary": "Race at high speed down a neon cyber highway, dodge traffic, grab boost orbs, and score near-miss combos.",
+      "about": [
+        "Turbo Neon Drift puts you behind the wheel of a sleek cyber interceptor racing down an endless illuminated highway. Engineered for smooth 60fps responsiveness across both touchscreen smartphones and desktop keyboards, the game blends crisp vector road lanes, glowing neon cruisers, and dynamic speed particle trails into an exhilarating reflex challenge.",
+        "As your velocity climbs with every kilometer traveled, rival traffic cruisers appear across three high-speed lanes. Golden energy orbs spawn along daring racing lines—collecting them awards instant bonus points. Threading closely past oncoming cars without colliding triggers a Near-Miss Bonus, rewarding bold lane changes with extra points and spark trails."
+      ],
+      "instructions": [
+        "Tap Play or press Spacebar to launch your cyber interceptor onto the highway.",
+        "Switch between the three neon lanes to avoid oncoming traffic cruisers.",
+        "Collect glowing golden orbs for +50 bonus points.",
+        "Pass closely beside rival cars to trigger +25 Near-Miss combos and climb your personal best."
+      ],
+      "controlsDesktop": "Use Left / Right Arrow keys or A / D to switch lanes smoothly, or click/tap the left and right sides of the highway.",
+      "controlsMobile": "Swipe Left or Right anywhere on the road, or tap the left or right half of the screen to steer.",
+      "tips": [
+        "Stay in the center lane whenever traffic density rises so you always keep two open escape paths.",
+        "Scan the top horizon of the road early rather than watching only your car's bumper.",
+        "Only chase golden boost orbs when the exit lane ahead is visibly clear."
+      ]
+    },
+    {
+      "id": "prism-breaker-pro",
+      "title": "Prism Breaker Pro",
+      "category": "Arcade",
+      "artTheme": "arcade",
+      "builtIn": true,
+      "summary": "Smash glowing neon prism bricks, catch Wide Paddle and Multi-Ball power-ups, and clear every stage.",
+      "about": [
+        "Prism Breaker Pro modernizes the classic brick-breaking arcade formula with luminous beveled neon prisms, fluid energy-ball motion trails, and crisp shatter physics. Built to respond instantaneously to mouse movement, arrow keys, or direct finger dragging on mobile displays, every ricochet delivers clean Web Audio feedback.",
+        "Each stage arranges multi-tiered rows of armored and standard neon bricks across the upper arena. Breaking bricks periodically drops falling power-up capsules: catch the cyan Wide Paddle capsule to expand your deflector shield, or grab the amber Multi-Ball capsule to split your energy orb into multiple simultaneous projectiles."
+      ],
+      "instructions": [
+        "Tap Play or press Spacebar to release the energy orb into the neon prism arena.",
+        "Move your paddle horizontally to keep the ball in play and bounce it toward the bricks.",
+        "Catch falling WIDE and MULTI capsules to upgrade your paddle or multiply balls.",
+        "Clear all bricks in the stage to advance to higher, faster levels."
+      ],
+      "controlsDesktop": "Move your Mouse cursor left and right across the arena, or use Left / Right Arrow keys (A / D).",
+      "controlsMobile": "Touch and drag your finger smoothly across the bottom half of the screen to position the paddle.",
+      "tips": [
+        "Carve a vertical tunnel up either the left or right wall early so the ball can bounce behind the top rows.",
+        "When Multi-Ball is active, prioritize keeping at least one ball safely in play rather than chasing every angle.",
+        "Hit the ball near the edges of your paddle to create sharp, angled shots."
+      ]
+    },
+    {
+      "id": "katana-fruit-slice",
+      "title": "Katana Fruit Slice",
+      "category": "Action",
+      "artTheme": "action",
+      "builtIn": true,
+      "summary": "Swipe your glowing katana blade to slice flying neon fruits into halves while dodging plasma bombs.",
+      "about": [
+        "Katana Fruit Slice transforms your cursor or fingertip into a razor-sharp glowing cyber blade in a fast-paced reflex slicing arcade challenge. Vibrant neon watermelons, citrus oranges, emerald kiwis, and purple berries launch upward in graceful arcs—slash cleanly through them to split each fruit into two falling halves with juicy particle splashes.",
+        "Precision and discipline determine how long your run survives. Mixed into the fruit volleys are volatile crimson plasma bombs; striking even a single bomb detonates your session immediately. Allowing three un-sliced fruits to drop below the bottom edge of the arena also ends the round."
+      ],
+      "instructions": [
+        "Tap Play or press Spacebar to begin the dojo fruit volleys.",
+        "Click-and-drag (desktop) or swipe (mobile) across airborne fruits to slice them.",
+        "Slice multiple fruits in a single uninterrupted swipe to build your score.",
+        "Avoid all red plasma bombs and do not let 3 fruits fall unsliced."
+      ],
+      "controlsDesktop": "Click and hold Left Mouse Button while dragging across airborne fruits to swing your katana blade.",
+      "controlsMobile": "Swipe your finger smoothly across the screen in continuous arcs to slice incoming fruits.",
+      "tips": [
+        "Wait a split second until fruits slow down at the peak of their arc before slicing.",
+        "Use wide, controlled horizontal arcs to catch multiple fruits in one swipe.",
+        "Watch closely for red bombs mixed into multi-fruit launches."
+      ]
+    },
+    {
+      "id": "astro-orbit",
+      "title": "Astro Orbit",
+      "category": "Puzzle",
+      "artTheme": "puzzle",
+      "builtIn": true,
+      "summary": "Time your orbital launches from planet to planet and dodge orbiting asteroid mines.",
+      "about": [
+        "Astro Orbit is a minimalist one-tap orbital gravity timing puzzle set in deep neon space. Your nimble spacecraft automatically locks into circular gravitational orbit around glowing celestial planets, rotating steadily until you command a tangential launch across the void toward the next target planet.",
+        "Every successful planetary capture awards points and shifts the camera smoothly upward into uncharted starfields. Orbiting crimson asteroid mines demand careful launch timing. Missing a planet's gravity well sends your ship drifting into deep space."
+      ],
+      "instructions": [
+        "Tap or press Spacebar to start orbiting the launch planet.",
+        "Watch your spacecraft's position as it rotates around the planet.",
+        "Tap or press Spacebar when your ship points toward the next planet's gravity ring.",
+        "Avoid orbiting red asteroid mines."
+      ],
+      "controlsDesktop": "Press Spacebar, Up Arrow, or Left Click anywhere on the game stage to launch.",
+      "controlsMobile": "Tap anywhere on the screen with a single finger to launch toward the next planet.",
+      "tips": [
+        "Time your launch along the tangent line toward the next planet's ring.",
+        "Take one extra revolution if a red asteroid mine is blocking the direct path.",
+        "Aim for the outer edge of the next planet's gravity ring for an easier capture."
+      ]
+    },
+    {
+      "id": "slide-out",
+      "title": "Slide Out",
+      "category": "Puzzle",
+      "artTheme": "puzzle",
+      "builtIn": false,
+      "gameUrl": "gam/Slide_Out_-_Block_Escape.html",
+      "thumbUrl": "thums/edited_1000187732.jpg",
+      "thumbDataUrl": "",
+      "summary": "",
+      "about": [],
+      "instructions": [],
+      "controlsDesktop": "",
+      "controlsMobile": "",
+      "tips": []
+    }
+  ]
+}
