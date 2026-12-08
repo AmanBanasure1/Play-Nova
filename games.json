@@ -116,6 +116,22 @@
       "controlsDesktop": "",
       "controlsMobile": "",
       "tips": []
+    },
+    {
+      "id": "slide-out-game",
+      "title": "Slide Out Game",
+      "category": "Puzzle",
+      "artTheme": "puzzle",
+      "builtIn": false,
+      "gameUrl": "gam/slide-out.html",
+      "thumbUrl": "thums/editedhuhj.jpg",
+      "thumbDataUrl": "",
+      "summary": "",
+      "about": [],
+      "instructions": [],
+      "controlsDesktop": "",
+      "controlsMobile": "",
+      "tips": []
     }
   ]
 }
